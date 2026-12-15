@@ -37,13 +37,13 @@ jobs:
 
       - name: Check ZIP file
         run: |
-          test -f "4GEE-Mini-Widget-Cloud-Build-Verified.zip"
-          unzip -t "4GEE-Mini-Widget-Cloud-Build-Verified.zip"
+          test -f "4GEE-Mini-Widget-Cloud-Build-Fixed-Compile1.zip"
+          unzip -t "4GEE-Mini-Widget-Cloud-Build-Fixed-Compile1.zip"
 
       - name: Extract project
         run: |
           mkdir -p source
-          unzip -q "4GEE-Mini-Widget-Cloud-Build-Verified.zip" -d source
+          unzip -q "4GEE-Mini-Widget-Cloud-Build-Fixed-Compile1.zip" -d source
 
       - name: Verify project structure
         run: |
