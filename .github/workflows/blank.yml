@@ -37,8 +37,8 @@ jobs:
 
       - name: Check ZIP file
         run: |
-          test -f "4GEE-Mini-Widget-Cloud-Build-Fixed-Compile1.zip"
-          unzip -t "4GEE-Mini-Widget-Cloud-Build-Fixed-Compile1.zip"
+          test -f "4GEE-Mini-Widget-RemoteViews-Fix.zip"
+          unzip -t "4GEE-Mini-Widget-RemoteViews-Fix.zip"
 
       - name: Extract project
         run: |
